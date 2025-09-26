@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Harry Potter",
+    "artifacts": [
+      {
+        "id": 1,
+        "name": "Invisibility Cloak",
+        "description": "A cloak that makes the wearer invisible",
+        "condition": 95
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Hermione Granger",
+    "artifacts": [
+      {
+        "id": 3,
+        "name": "Time-Turner",
+        "description": "A device for time travel",
+        "condition": 95
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Ron Weasley",
+    "artifacts": []
+  }
+]
+

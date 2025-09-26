@@ -1,0 +1,21 @@
+[ {
+  "id" : 1,
+  "name" : "Invisibility Cloak",
+  "description" : "A cloak that makes the wearer invisible",
+  "condition" : 5
+}, {
+  "id" : 2,
+  "name" : "Elder Wand",
+  "description" : "The most powerful wand in existence",
+  "condition" : 95
+}, {
+  "id" : 3,
+  "name" : "Time-Turner",
+  "description" : "A device for time travel",
+  "condition" : 95
+}, {
+  "id" : 4,
+  "name" : "Marauder's Map",
+  "description" : "A magical map showing everyone's location",
+  "condition" : 100
+} ]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "name": "Invisibility Cloak",
+    "description": "A cloak that makes the wearer invisible",
+    "condition": 5,
+    "owner": {
+      "id": 1,
+      "name": "Harry Potter"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Elder Wand",
+    "description": "The most powerful wand in existence",
+    "condition": 100,
+    "owner": null
+  },
+  {
+    "id": 3,
+    "name": "Time-Turner",
+    "description": "A device for time travel",
+    "condition": 95,
+    "owner": {
+      "id": 2,
+      "name": "Hermione Granger"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Marauder's Map",
+    "description": "A magical map showing everyone's location",
+    "condition": 100,
+    "owner": null
+  }
+]

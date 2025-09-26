@@ -1,0 +1,14 @@
+[
+  {
+    "artifactName": "Invisibility Cloak",
+    "fromWizard": null,
+    "toWizard": "Harry Potter",
+    "timestamp": "2025-01-15T10:30:00"
+  },
+  {
+    "artifactName": "Time-Turner",
+    "fromWizard": null,
+    "toWizard": "Hermione Granger",
+    "timestamp": "2025-01-15T10:30:05"
+  }
+]
